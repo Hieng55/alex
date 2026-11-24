@@ -1,0 +1,45 @@
+/*
+ * DESIGN TOKENS — điểm chỉnh sửa duy nhất cho màu sắc, font và kích thước chung.
+ * Các component trong main.css chỉ được dùng biến từ file này.
+ */
+:root {
+  /* Typography */
+  --font-display: "Forum", Georgia, serif;
+  --font-body: "Jost", Arial, sans-serif;
+  --font-size-min: 0.8125rem; /* 13px — không dùng cỡ nhỏ hơn */
+  --font-size-nav: 0.875rem;
+  --font-size-body: 1rem;
+  --font-size-button: 0.8125rem;
+  --font-size-eyebrow: 0.8125rem;
+  --font-size-hero: clamp(3.25rem, 6.5vw, 7.25rem);
+  --line-height-body: 1.7;
+
+  /* Brand palette */
+  --color-brand: #1a2751;
+  --color-brand-hover: #2b3e76;
+  --color-background: #ffffff;
+  --color-surface-soft: #fff8fa;
+  --color-text: #1a2751;
+  --color-text-soft: #65708f;
+  --color-blush: #efd3da;
+  --color-border: rgba(26, 39, 81, 0.14);
+  --color-on-brand: #ffffff;
+
+  /* Layout */
+  --container-width: 90rem;
+  --container-gutter: clamp(1.25rem, 4vw, 4.5rem);
+  --header-height: 6.75rem;
+  --header-height-compact: 5.25rem;
+  --logo-size: 5.75rem;
+  --radius-pill: 999px;
+  --transition-fast: 180ms ease;
+  --transition-base: 280ms ease;
+  --shadow-header: 0 1rem 2.5rem rgba(26, 39, 81, 0.08);
+}
+
+@media (max-width: 64rem) {
+  :root {
+    --header-height: 5.5rem;
+    --logo-size: 4.75rem;
+  }
+}
