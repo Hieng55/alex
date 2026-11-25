@@ -15,7 +15,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/design-tokens.css" />
-    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/main.css?v=20261126-service-links" />
     <script src="js/main.js" defer></script>
   </head>
   <body>
@@ -23,7 +23,7 @@
 
     <header class="site-header" data-header>
       <div class="header-shell">
-        <a class="brand" href="#home" aria-label="Alex Nails Hair & Spa — Home">
+        <a class="brand" href="index.html" aria-label="Alex Nails Hair & Spa — Home">
           <img
             class="brand-logo"
             src="image/logo-2-1.png"
@@ -48,11 +48,11 @@
 
         <nav class="primary-navigation" id="primary-navigation" aria-label="Primary navigation" data-navigation>
           <ul class="nav-list">
-            <li><a class="nav-link is-active" href="#home">Home</a></li>
-            <li><a class="nav-link" href="#about">About Us</a></li>
-            <li><a class="nav-link" href="#services">Services</a></li>
-            <li><a class="nav-link" href="#gallery">Gallery</a></li>
-            <li><a class="nav-link" href="#contact">Contact Us</a></li>
+            <li><a class="nav-link is-active" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="about.html">About Us</a></li>
+            <li><a class="nav-link" href="services.html">Services</a></li>
+            <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li><a class="nav-link" href="contact.html">Contact Us</a></li>
           </ul>
 
           <a
@@ -73,25 +73,38 @@
         >
           Book Appointment
         </a>
+
       </div>
     </header>
 
     <main id="main-content">
       <section class="hero" id="home" aria-labelledby="hero-title">
         <div class="hero-content">
-          <p class="eyebrow">Nails · Hair · Spa</p>
+          <p class="eyebrow">
+            <span class="eyebrow-ornament" aria-hidden="true"><span></span></span>
+            <span>Alex Nails Hair &amp; Spa</span>
+            <span class="eyebrow-ornament eyebrow-ornament--right" aria-hidden="true"><span></span></span>
+          </p>
           <h1 id="hero-title">Beauty, thoughtfully <em>finished.</em></h1>
           <p class="hero-copy">
             A quiet moment for you, with polished details and care designed to make every visit feel special.
           </p>
-          <a
-            class="hero-link"
-            href="https://www.lldtek.org/salon/appt/VmtGZk1URXpNemc9"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Reserve your moment
-          </a>
+          <div class="hero-actions">
+            <a
+              class="hero-link"
+              href="https://www.lldtek.org/salon/appt/VmtGZk1URXpNemc9"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Reserve your moment
+            </a>
+            <a class="hero-link hero-link--call" href="tel:+17038883677" aria-label="Call 703-888-3677">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17">
+                <path d="M7.1 2.9 9.6 7a1.5 1.5 0 0 1-.2 1.8L8 10.2a13.8 13.8 0 0 0 5.8 5.8l1.4-1.4a1.5 1.5 0 0 1 1.8-.2l4.1 2.5a1.5 1.5 0 0 1 .7 1.6l-.4 2.2a1.5 1.5 0 0 1-1.5 1.3C10 22 2 14 2 4.1a1.5 1.5 0 0 1 1.3-1.5l2.2-.4a1.5 1.5 0 0 1 1.6.7Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+              </svg>
+              703-888-3677
+            </a>
+          </div>
         </div>
         <div class="hero-image-wrap" aria-hidden="true">
           <img
@@ -100,14 +113,603 @@
             alt=""
             width="1672"
             height="941"
+            fetchpriority="high"
           />
         </div>
       </section>
 
-      <section class="placeholder-section" id="about" aria-label="About Us placeholder"></section>
-      <section class="placeholder-section" id="services" aria-label="Services placeholder"></section>
-      <section class="placeholder-section" id="gallery" aria-label="Gallery placeholder"></section>
-      <section class="placeholder-section" id="contact" aria-label="Contact Us placeholder"></section>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about-shell">
+          <div class="about-visual">
+            <img
+              src="image/about us/Luxury Spa Pedicure with Pink Petals.png"
+              alt="A nail specialist providing a relaxing pedicure in an elegant salon"
+              width="1254"
+              height="1254"
+              loading="lazy"
+            />
+            <div class="about-visual-mark" aria-hidden="true">
+              <span>Alex</span>
+              <small>Nails · Hair · Spa</small>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p class="section-kicker">About Us</p>
+            <h2 id="about-title">Care in every <em>detail.</em></h2>
+            <p class="about-copy">
+              At Alex Nails Hair &amp; Spa, every visit is a moment to slow down, feel cared for and leave
+              beautifully refreshed. Thoughtful service and polished details make your time with us truly yours.
+            </p>
+
+            <div class="opening-hours">
+              <p class="opening-hours__title">Opening Hours</p>
+              <dl>
+                <div>
+                  <dt>Mon—Sat</dt>
+                  <dd>9 AM—8 PM</dd>
+                </div>
+                <div>
+                  <dt>Sunday</dt>
+                  <dd>10 AM—5 PM</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="about-actions">
+              <a
+                class="about-button about-button--primary"
+                href="https://www.lldtek.org/salon/appt/VmtGZk1URXpNemc9"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Book Appointment
+              </a>
+              <a class="about-button about-button--call" href="tel:+17038883677">
+                <span>Call</span> 703-888-3677
+              </a>
+            </div>
+
+            <div class="about-social" aria-label="Find Alex Nails Hair & Spa online">
+              <p>Follow &amp; Find Us</p>
+              <div class="about-social__links">
+                <a
+                  href="https://maps.google.com/?cid=1920010730972232752"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Find Alex Nails Hair & Spa on Google Maps"
+                >
+                  <img
+                    src="https://thesvg.org/icons/google-maps/default.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Google Maps
+                </a>
+                <a
+                  href="https://www.facebook.com/alexnailshairspa"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Follow Alex Nails Hair & Spa on Facebook"
+                >
+                  <img
+                    src="https://thesvg.org/icons/facebook/default.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Facebook
+                </a>
+                <a
+                  href="https://www.instagram.com/alexnailshairspa/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Follow Alex Nails Hair & Spa on Instagram"
+                >
+                  <img
+                    src="https://thesvg.org/icons/instagram-badge/default.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Instagram
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services" id="services" aria-labelledby="services-title">
+        <div class="services-shell">
+          <header class="services-header">
+            <div>
+              <p class="section-kicker">Our Services</p>
+              <h2 id="services-title">Beauty, from every <em>angle.</em></h2>
+            </div>
+            <p>
+              Explore nail, hair, beauty and relaxation services created to make your time with us feel special.
+            </p>
+          </header>
+
+          <div class="services-grid">
+            <a class="service-card" href="services.html#manicure" aria-label="View Manicure services">
+              <img src="image/services/manicure.jpg" alt="A refined manicure service" width="800" height="1000" loading="lazy" />
+              <div class="service-card__content">
+                <span>Nail Care</span>
+                <h3>Manicure</h3>
+              </div>
+            </a>
+
+            <a class="service-card" href="services.html#pedicure" aria-label="View Pedicure services">
+              <img src="image/services/Luxurious Signature Pedicure Spa Scene.png" alt="A luxurious signature pedicure treatment" width="1254" height="1254" loading="lazy" />
+              <div class="service-card__content">
+                <span>Nail Care</span>
+                <h3>Pedicure</h3>
+              </div>
+            </a>
+
+            <a class="service-card" href="services.html#full-set" aria-label="View Full Set and Fill In services">
+              <img src="image/services/full set.jpg" alt="Pink full set nail extensions" width="800" height="1000" loading="lazy" />
+              <div class="service-card__content">
+                <span>Nail Care</span>
+                <h3>Full Set &amp; Fill In</h3>
+              </div>
+            </a>
+
+            <a class="service-card" href="services.html#hair" aria-label="View Hair services">
+              <img src="image/services/hair services.jpg" alt="Professional hair styling service" width="800" height="1000" loading="lazy" />
+              <p class="service-card__offer">Limited Time 20% Off</p>
+              <div class="service-card__content">
+                <span>Hair</span>
+                <h3>Hair Services</h3>
+              </div>
+            </a>
+
+            <a class="service-card" href="services.html#waxing" aria-label="View Waxing services">
+              <img src="image/services/waxing.jpg" alt="Professional waxing treatment" width="800" height="1000" loading="lazy" />
+              <p class="service-card__offer">Limited Time 20% Off</p>
+              <div class="service-card__content">
+                <span>Body Care</span>
+                <h3>Waxing Services</h3>
+              </div>
+            </a>
+
+            <a class="service-card" href="services.html#massage" aria-label="View Massage services">
+              <img src="image/services/massage.jpg" alt="A calming facial massage" width="800" height="1000" loading="lazy" />
+              <div class="service-card__content">
+                <span>Relaxation</span>
+                <h3>Massage</h3>
+              </div>
+            </a>
+
+            <a class="service-card" href="services.html#eyelash" aria-label="View Eyelash services">
+              <img src="image/services/eyelash.jpg" alt="Detailed eyelash extension service" width="800" height="1000" loading="lazy" />
+              <div class="service-card__content">
+                <span>Eyes</span>
+                <h3>Eyelash Services</h3>
+              </div>
+            </a>
+
+            <a class="service-card" href="services.html#permanent-makeup" aria-label="View Permanent Makeup services">
+              <img src="image/services/pmu.jpg" alt="Permanent lip makeup application" width="800" height="1000" loading="lazy" />
+              <p class="service-card__offer">Limited Time 20% Off</p>
+              <div class="service-card__content">
+                <span>Beauty</span>
+                <h3>Permanent Makeup</h3>
+              </div>
+            </a>
+
+            <a class="service-card" href="services.html#face-makeup" aria-label="View Face Makeup services">
+              <img src="image/services/facemakeup.jpg" alt="Elegant face makeup application" width="800" height="1000" loading="lazy" />
+              <p class="service-card__offer">Limited Time 20% Off</p>
+              <div class="service-card__content">
+                <span>Beauty</span>
+                <h3>Face Makeup</h3>
+              </div>
+            </a>
+
+            <a class="service-card" href="services.html#skin-care" aria-label="View Skin Care services">
+              <img src="image/services/skincarre.jpg" alt="A nourishing facial skin care treatment" width="800" height="1000" loading="lazy" />
+              <p class="service-card__offer">Limited Time 20% Off</p>
+              <div class="service-card__content">
+                <span>Face Care</span>
+                <h3>Skin Care</h3>
+              </div>
+            </a>
+
+            <a class="service-card service-card--kids" href="services.html#kids" aria-label="View Prince and Princess services">
+              <img src="image/services/prince.jpg" alt="A child enjoying a gentle nail service" width="800" height="1000" loading="lazy" />
+              <div class="service-card__content">
+                <span>For Kids</span>
+                <h3><span>Prince &amp; Princess</span><span>Services</span></h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="services-cta">
+            <p>Ready for a little time just for you?</p>
+            <a
+              class="about-button about-button--primary"
+              href="https://www.lldtek.org/salon/appt/VmtGZk1URXpNemc9"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book Appointment
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="welcome-banner" aria-labelledby="welcome-title">
+        <div class="welcome-banner__content">
+          <p class="section-kicker">Your Moment Awaits</p>
+          <h2 id="welcome-title">Welcome to <em>Alex Nails Hair &amp; Spa</em></h2>
+          <p>
+            Step into a calm, polished space where thoughtful beauty care and time for yourself come together.
+          </p>
+          <div class="welcome-banner__actions">
+            <a
+              class="about-button about-button--primary"
+              href="https://www.lldtek.org/salon/appt/VmtGZk1URXpNemc9"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book Appointment
+            </a>
+            <a class="about-button welcome-banner__call" href="tel:+17038883677">
+              Call 703-888-3677
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews" aria-labelledby="reviews-title">
+        <div class="reviews-shell">
+          <header class="reviews-header">
+            <div>
+              <p class="section-kicker">Customer Reviews</p>
+              <h2 id="reviews-title">Kind words from <em>our guests.</em></h2>
+            </div>
+            <p class="reviews-note">Sample review content — replace with verified customer feedback before publishing.</p>
+          </header>
+
+          <!-- Sample testimonials requested by the site owner. Replace with verified reviews before publishing. -->
+          <div
+            class="reviews-track"
+            id="reviews-track"
+            data-review-track
+            tabindex="0"
+            aria-label="Customer review slider"
+          >
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                “The salon feels calm and welcoming, and my manicure came out beautifully polished. I left feeling completely refreshed.”
+              </blockquote>
+              <footer><span aria-hidden="true">ER</span><strong>Emily R.</strong></footer>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                “My pedicure was relaxing from start to finish. The thoughtful service and attention to detail made the visit feel special.”
+              </blockquote>
+              <footer><span aria-hidden="true">SM</span><strong>Sophia M.</strong></footer>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                “I loved how carefully my stylist listened before getting started. My hair felt soft, fresh and easy to manage afterward.”
+              </blockquote>
+              <footer><span aria-hidden="true">OT</span><strong>Olivia T.</strong></footer>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                “The eyelash service was gentle and comfortable, and the finished look felt elegant without being overdone.”
+              </blockquote>
+              <footer><span aria-hidden="true">MK</span><strong>Mia K.</strong></footer>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                “Such a peaceful experience. The massage helped me slow down and relax, and everyone made me feel well cared for.”
+              </blockquote>
+              <footer><span aria-hidden="true">AL</span><strong>Ava L.</strong></footer>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                “Everything felt clean, comfortable and thoughtfully arranged. It is a lovely place to enjoy a little time for yourself.”
+              </blockquote>
+              <footer><span aria-hidden="true">GP</span><strong>Grace P.</strong></footer>
+            </article>
+          </div>
+
+          <div class="reviews-controls" aria-label="Review slider controls">
+            <button type="button" data-review-prev aria-controls="reviews-track">Previous</button>
+            <button type="button" data-review-next aria-controls="reviews-track">Next</button>
+          </div>
+        </div>
+      </section>
+      <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="gallery-shell">
+          <header class="gallery-header">
+            <p class="section-kicker">Our Gallery</p>
+            <h2 id="gallery-title">A glimpse of <em>Alex.</em></h2>
+            <p>Explore a selection of beauty moments, polished details and finished looks from our salon.</p>
+          </header>
+
+          <div class="gallery-grid">
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 01">
+              <img src="image/gallery/alex-nails-hair-and-spa-1.jpg" alt="Alex Nails Hair & Spa gallery image 1" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 02">
+              <img src="image/gallery/alex-nails-hair-and-spa-2.jpg" alt="Alex Nails Hair & Spa gallery image 2" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 03">
+              <img src="image/gallery/alex-nails-hair-and-spa-3.jpg" alt="Alex Nails Hair & Spa gallery image 3" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 04">
+              <img src="image/gallery/alex-nails-hair-and-spa-4.jpg" alt="Alex Nails Hair & Spa gallery image 4" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 05">
+              <img src="image/gallery/alex-nails-hair-and-spa-5.jpg" alt="Alex Nails Hair & Spa gallery image 5" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 06">
+              <img src="image/gallery/alex-nails-hair-and-spa-6.jpg" alt="Alex Nails Hair & Spa gallery image 6" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 07">
+              <img src="image/gallery/alex-nails-hair-and-spa-7.jpg" alt="Alex Nails Hair & Spa gallery image 7" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 08">
+              <img src="image/gallery/alex-nails-hair-and-spa-8.jpg" alt="Alex Nails Hair & Spa gallery image 8" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 09">
+              <img src="image/gallery/alex-nails-hair-and-spa-9.jpg" alt="Alex Nails Hair & Spa gallery image 9" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 10">
+              <img src="image/gallery/alex-nails-hair-and-spa-10.jpg" alt="Alex Nails Hair & Spa gallery image 10" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 11">
+              <img src="image/gallery/alex-nails-hair-and-spa-11.jpg" alt="Alex Nails Hair & Spa gallery image 11" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+            <button class="gallery-item" type="button" data-gallery-item data-caption="Alex Nails Hair & Spa — Gallery 12">
+              <img src="image/gallery/alex-nails-hair-and-spa-12.jpg" alt="Alex Nails Hair & Spa gallery image 12" width="2000" height="2000" loading="lazy" decoding="async" />
+            </button>
+          </div>
+        </div>
+
+        <dialog class="gallery-lightbox" data-gallery-dialog aria-label="Gallery image preview">
+          <button class="gallery-lightbox__close" type="button" data-gallery-close aria-label="Close gallery">
+            <svg class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+          <button class="gallery-lightbox__nav gallery-lightbox__nav--prev" type="button" data-gallery-prev aria-label="Previous gallery image">
+            <svg class="lucide lucide-chevron-left" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+          </button>
+          <img src="" alt="" data-gallery-image />
+          <button class="gallery-lightbox__nav gallery-lightbox__nav--next" type="button" data-gallery-next aria-label="Next gallery image">
+            <svg class="lucide lucide-chevron-right" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <p data-gallery-caption></p>
+        </dialog>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-shell">
+          <div class="contact-panel">
+            <p class="section-kicker">Contact Us</p>
+            <h2 id="contact-title">Come by for a little <em>time for you.</em></h2>
+            <p class="contact-intro">
+              Visit Alex Nails Hair &amp; Spa in Alexandria or reserve your appointment online. We look forward
+              to welcoming you.
+            </p>
+
+            <dl class="contact-details">
+              <div class="contact-detail contact-detail--wide">
+                <dt>Address</dt>
+                <dd>
+                  <a href="https://maps.google.com/?cid=1920010730972232752" target="_blank" rel="noopener noreferrer">
+                    7770F Richmond Hwy Unit F<br />Alexandria, VA 22306
+                  </a>
+                </dd>
+              </div>
+              <div class="contact-detail">
+                <dt>Phone</dt>
+                <dd><a href="tel:+17038883677">703-888-3677</a></dd>
+              </div>
+              <div class="contact-detail">
+                <dt>Booking</dt>
+                <dd>
+                  <a href="https://www.lldtek.org/salon/appt/VmtGZk1URXpNemc9" target="_blank" rel="noopener noreferrer">
+                    Online appointments
+                  </a>
+                </dd>
+              </div>
+              <div class="contact-detail contact-detail--wide">
+                <dt>Business Hours</dt>
+                <dd class="contact-hours">
+                  <span><b>Monday—Saturday</b><time>9 AM—8 PM</time></span>
+                  <span><b>Sunday</b><time>10 AM—5 PM</time></span>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="contact-actions">
+              <a class="about-button about-button--primary" href="tel:+17038883677">Call 703-888-3677</a>
+              <a
+                class="about-button about-button--call"
+                href="https://www.lldtek.org/salon/appt/VmtGZk1URXpNemc9"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Book Appointment
+              </a>
+            </div>
+
+            <div class="about-social contact-social" aria-label="Find Alex Nails Hair & Spa online">
+              <p>Follow &amp; Find Us</p>
+              <div class="about-social__links">
+                <a href="https://maps.google.com/?cid=1920010730972232752" target="_blank" rel="noopener noreferrer" aria-label="Find Alex Nails Hair & Spa on Google Maps">
+                  <img src="https://thesvg.org/icons/google-maps/default.svg" alt="" width="24" height="24" loading="lazy" decoding="async" />
+                  Google Maps
+                </a>
+                <a href="https://www.facebook.com/alexnailshairspa" target="_blank" rel="noopener noreferrer" aria-label="Follow Alex Nails Hair & Spa on Facebook">
+                  <img src="https://thesvg.org/icons/facebook/default.svg" alt="" width="24" height="24" loading="lazy" decoding="async" />
+                  Facebook
+                </a>
+                <a href="https://www.instagram.com/alexnailshairspa/" target="_blank" rel="noopener noreferrer" aria-label="Follow Alex Nails Hair & Spa on Instagram">
+                  <img src="https://thesvg.org/icons/instagram-badge/default.svg" alt="" width="24" height="24" loading="lazy" decoding="async" />
+                  Instagram
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3828.8894182185163!2d-77.08731302355297!3d38.74690365556988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7ae6b53c00261%3A0x1aa53f965089bc30!2sAlex%20Nails%20Hair%20%26%20Spa!5e1!3m2!1sen!2s!4v1795546919103!5m2!1sen!2s"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="Alex Nails Hair & Spa location on Google Maps"
+            ></iframe>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="footer-shell">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a class="footer-brand__mark" href="index.html" aria-label="Alex Nails Hair & Spa — Home">
+              <img src="image/logo-2-1.png" alt="Alex Nails Hair & Spa" width="1500" height="1500" loading="lazy" />
+            </a>
+            <p class="footer-brand__name">Alex Nails Hair &amp; Spa</p>
+            <p class="footer-brand__copy">
+              Thoughtful beauty care, polished details and a little time just for you in Alexandria, Virginia.
+            </p>
+            <div class="footer-social" aria-label="Alex Nails Hair & Spa social links">
+              <a href="https://maps.google.com/?cid=1920010730972232752" target="_blank" rel="noopener noreferrer" aria-label="Find Alex Nails Hair & Spa on Google Maps">
+                <img src="https://thesvg.org/icons/google-maps/default.svg" alt="" width="24" height="24" loading="lazy" decoding="async" />
+              </a>
+              <a href="https://www.facebook.com/alexnailshairspa" target="_blank" rel="noopener noreferrer" aria-label="Follow Alex Nails Hair & Spa on Facebook">
+                <img src="https://thesvg.org/icons/facebook/default.svg" alt="" width="24" height="24" loading="lazy" decoding="async" />
+              </a>
+              <a href="https://www.instagram.com/alexnailshairspa/" target="_blank" rel="noopener noreferrer" aria-label="Follow Alex Nails Hair & Spa on Instagram">
+                <img src="https://thesvg.org/icons/instagram-badge/default.svg" alt="" width="24" height="24" loading="lazy" decoding="async" />
+              </a>
+            </div>
+          </div>
+
+          <nav class="footer-column" aria-label="Footer navigation">
+            <p class="footer-heading">Explore</p>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-column">
+            <p class="footer-heading">Visit Us</p>
+            <address>
+              <a href="https://maps.google.com/?cid=1920010730972232752" target="_blank" rel="noopener noreferrer">
+                7770F Richmond Hwy Unit F<br />Alexandria, VA 22306
+              </a>
+            </address>
+            <a href="tel:+17038883677">703-888-3677</a>
+          </div>
+
+          <div class="footer-column">
+            <p class="footer-heading">Business Hours</p>
+            <dl class="footer-hours">
+              <div><dt>Mon—Sat</dt><dd>9 AM—8 PM</dd></div>
+              <div><dt>Sunday</dt><dd>10 AM—5 PM</dd></div>
+            </dl>
+            <a
+              class="footer-booking"
+              href="https://www.lldtek.org/salon/appt/VmtGZk1URXpNemc9"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book Appointment
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            <span>&copy; 2026 Alex Nails Hair &amp; Spa. All rights reserved.</span>
+            <span class="footer-credit">
+              Designed by
+              <a href="https://tdtransactionsllc.com/" target="_blank" rel="noopener noreferrer"><strong>TD Transactions</strong></a>&nbsp;LLC
+              · Developed by
+              <a href="https://webs4v.vn/" target="_blank" rel="noopener noreferrer"><strong>Webs4V</strong></a>
+            </span>
+          </p>
+          <a href="#home">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+    <nav class="mobile-app-nav" aria-label="Mobile app navigation">
+      <a class="mobile-app-nav__item is-active" href="index.html" data-mobile-tab="home" aria-current="page">
+        <svg class="lucide lucide-house" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 10 9-7 9 7" /><path d="M5 9v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9" /><path d="M9 21v-6h6v6" />
+        </svg>
+        <span>Home</span>
+      </a>
+      <a class="mobile-app-nav__item" href="services.html" data-mobile-tab="services">
+        <svg class="lucide lucide-scissors" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="6" cy="7" r="3" /><path d="m8.7 8.3 11.6 6.4" /><circle cx="6" cy="17" r="3" /><path d="M8.7 15.7 20.3 9.3" />
+        </svg>
+        <span>Services</span>
+      </a>
+      <a class="mobile-app-nav__item mobile-app-nav__book" href="https://www.lldtek.org/salon/appt/VmtGZk1URXpNemc9" target="_blank" rel="noopener noreferrer" aria-label="Book an appointment">
+        <span class="mobile-app-nav__book-icon">
+          <svg class="lucide lucide-calendar-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /><path d="m9 16 2 2 4-4" />
+          </svg>
+        </span>
+        <span>Book</span>
+      </a>
+      <a class="mobile-app-nav__item" href="gallery.html" data-mobile-tab="gallery">
+        <svg class="lucide lucide-images" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 22H4a2 2 0 0 1-2-2V6" /><path d="m22 13-3.3-3.3a2.4 2.4 0 0 0-3.4 0L6 19" /><rect width="16" height="16" x="6" y="2" rx="2" /><circle cx="14" cy="8" r="2" />
+        </svg>
+        <span>Gallery</span>
+      </a>
+      <a class="mobile-app-nav__item" href="contact.html" data-mobile-tab="contact">
+        <svg class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="3" />
+        </svg>
+        <span>Contact</span>
+      </a>
+    </nav>
   </body>
 </html>

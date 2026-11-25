@@ -19,11 +19,16 @@
   --color-brand-hover: #2b3e76;
   --color-background: #ffffff;
   --color-surface-soft: #fff8fa;
+  --color-surface-blush: #fff1f5;
   --color-text: #1a2751;
   --color-text-soft: #65708f;
   --color-blush: #efd3da;
+  --color-rose: #b97889;
   --color-border: rgba(26, 39, 81, 0.14);
   --color-on-brand: #ffffff;
+  --color-image-overlay: rgba(12, 20, 46, 0.94);
+  --color-surface-glass: rgba(255, 255, 255, 0.72);
+  --color-dialog-backdrop: rgba(12, 20, 46, 0.82);
 
   /* Layout */
   --container-width: 90rem;
@@ -41,5 +46,12 @@
   :root {
     --header-height: 5.5rem;
     --logo-size: 4.75rem;
+  }
+}
+
+@media (max-width: 50rem) {
+  :root {
+    --header-height: 4.75rem;
+    --logo-size: 4rem;
   }
 }
