@@ -1,0 +1,7 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/$USER/public_html/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp index.html about.html services.html gallery.html contact.html $DEPLOYPATH
+    - /bin/cp -R css js image $DEPLOYPATH
