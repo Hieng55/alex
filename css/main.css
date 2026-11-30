@@ -2783,7 +2783,8 @@ body.dialog-open {
   }
 
   .hero {
-    align-items: flex-end;
+    align-items: center;
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
   }
 
   .hero::before {
@@ -2795,9 +2796,9 @@ body.dialog-open {
   }
 
   .hero-content {
-    align-self: flex-end;
+    align-self: center;
     width: calc(100% - 2rem);
-    margin: 0 1rem calc(6rem + env(safe-area-inset-bottom, 0px));
+    margin: 1rem;
     padding: 1.5rem;
     border: 1px solid rgba(255, 255, 255, 0.68);
     border-radius: 1.75rem;
@@ -2871,6 +2872,13 @@ body.dialog-open {
     padding-left: 1rem;
   }
 
+  .about {
+    background-image: url("../image/background/Elegant Blush Manicure with Lilies.png");
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
   .about-visual {
     width: min(100%, 31rem);
     margin-inline: auto;
@@ -2878,6 +2886,43 @@ body.dialog-open {
 
   .about-content {
     max-width: 36rem;
+  }
+
+  .about::before,
+  .about::after {
+    display: none;
+  }
+
+  .about .about-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+    margin-top: 1.5rem;
+  }
+
+  .about .about-actions .about-button {
+    width: 100%;
+  }
+
+  .about .about-social {
+    margin-top: 1.75rem;
+    padding-top: 1.25rem;
+  }
+
+  .about .about-social__links {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .about .about-social__links a {
+    min-height: 2.75rem;
+    justify-content: flex-start;
+    padding: 0.5rem 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
   }
 
   .services-header {
